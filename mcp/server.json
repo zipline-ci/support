@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.zipline-ci/zipline",
+  "name": "fast.zipline/mcp",
   "title": "Zipline",
   "description": "Read GitHub Actions logs, rerun failed jobs and check costs on Zipline's Linux runners.",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "websiteUrl": "https://zipline.fast/docs/mcp",
   "icons": [
     { "src": "https://zipline.fast/favicon.svg", "mimeType": "image/svg+xml", "sizes": ["any"] },
